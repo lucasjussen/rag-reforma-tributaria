@@ -1,0 +1,40 @@
+Usando as 20 perguntas de perguntas_eval.json
+
+--- Dentro do escopo ---
+busca@5 ok  cita ok  | Art.    100 | Como fica a compra de matéria-prima, insumos e embalagens por empresa 
+busca@5 ok  cita ok  | Art.     22 | Se o fornecedor no Brasil vender pelo marketplace e não emitir nota fi
+busca@5 ok  cita ok  | Art.    278 | Uma pessoa que aluga um imóvel mobiliado por temporada, ou que tem uni
+busca@5 ok  cita ok  | Art.    241 | Se no futuro a importação de planos de saúde for permitida, o IBS e a 
+busca@5 ok  cita ok  | Art.    218 | Como um credenciado de meios de pagamento que está no regime regular p
+busca@5 ok  cita ok  | Art.    133 | Qual é a alíquota reduzida de IBS e CBS sobre medicamentos registrados
+busca@5 ok  cita ok  | Art.     93 | Quais operações de importação ficam com suspensão do IBS e da CBS quan
+busca@5 ok  cita ok  | Art.    522 | Quando a alíquota do IPI sobre importações e aquisições no mercado int
+busca@5 ok  cita ok  | Art.     80 | Quando um serviço de logística, como armazenagem ou despacho aduaneiro
+busca@5 ok  cita ok  | Art.    408 | Se uma mesma operação gerar fato gerador de ICMS ou ISS e de IBS em an
+busca@5 ok  cita ok  | Art.     26 | Quais condições um fundo imobiliário ou Fiagro precisa cumprir para nã
+busca@5 ok  cita ok  | Art.     24 | Quem emite o documento fiscal eletrônico nas operações com rerrefinado
+busca@5 ok  cita ok  | Art.     83 | Se minha habilitação como empresa comercial exportadora for cancelada,
+busca@5 ok  cita ok  | Art.    212 | Quais operações ligadas ao FGTS pagam IBS e CBS, e qual alíquota se ap
+busca@5 ok  cita ok  | Art.    227 | Quais informações as seguradoras, entidades de previdência complementa
+busca@5 ok  cita ok  | Art.    491 | Se um ministério ou órgão público for extinto ou incorporado, quem ass
+busca@5 ok  cita ok  | Art.     22 | Se a plataforma digital intermediar vendas de um fornecedor, ela pode 
+busca@5 ok  cita XX  | Art.    538 | Uma empresa que vende etanol, inclusive como combustível, paga PIS/Pas
+busca@5 ok  cita ok  | Art.    191 | Quais informações as instituições financeiras precisam prestar sobre s
+busca@5 ok  cita ok  | Art.    406 | Como faço para calcular a base de cálculo do IBS e da CBS sobre bens d
+
+--- Fora do escopo (deve responder que não encontrou) ---
+ok  | Qual é a alíquota do IPTU em Curitiba?
+ok  | Como declaro meu imposto de renda de pessoa física?
+ok  | Quantas parcelas de seguro-desemprego eu tenho direito?
+ok  | Qual a receita de bolo de cenoura?
+ok  | Quem ganhou a Copa do Mundo de 2022?
+
+===== RESULTADO =====
+Busca: artigo certo em 1º lugar   17/20 (85%)
+Busca: artigo certo entre os 5    20/20 (100%)
+Resposta cita o artigo certo      19/20 (95%)
+Fora do escopo recusado           5/5 (100%)
+Tempo médio por resposta          5.9 s
+
+Score dos acertos: menor 0.604 | Score fora do escopo: maior 0.574
+(o SCORE_MINIMO do src/index.js deve ficar entre esses dois números)
